@@ -1,0 +1,6 @@
+embed_index.npz
+dataset/
+uploads/
+*.h5
+*.keras
+node_modules/
